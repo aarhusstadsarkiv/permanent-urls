@@ -13,7 +13,7 @@ from settings import MATTERMOST
 # --- Config ---
 CSV_PATH = Path("data/redirects.csv")
 REQUEST_TIMEOUT_SECONDS = 10
-SLEEP_BETWEEN_REQUESTS_SECONDS = 1
+SLEEP_BETWEEN_REQUESTS_SECONDS = 7
 
 LOG_PATH = Path("logs/main.log")
 LOG_PATH.parent.mkdir(parents=True, exist_ok=True)
